@@ -1,0 +1,444 @@
+{
+  "version": 1,
+  "styles": [
+    {
+      "id": "classic_single",
+      "name": "1 Foto",
+      "category": "CLASSIC",
+      "minPhotos": 1,
+      "maxPhotos": 1,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "classic_2_vert",
+      "name": "2 Vertical",
+      "category": "CLASSIC",
+      "minPhotos": 2,
+      "maxPhotos": 2,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 0.5, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.0, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "classic_2_horiz",
+      "name": "2 Horiz.",
+      "category": "CLASSIC",
+      "minPhotos": 2,
+      "maxPhotos": 2,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 1.0, "bottom": 0.5, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.0, "top": 0.5, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "classic_3_top",
+      "name": "3 Arriba",
+      "category": "CLASSIC",
+      "minPhotos": 3,
+      "maxPhotos": 3,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 1.0, "bottom": 0.52, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.0, "top": 0.52, "right": 0.5, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.52, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "classic_3_left",
+      "name": "3 Izquierda",
+      "category": "CLASSIC",
+      "minPhotos": 3,
+      "maxPhotos": 3,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 0.55, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.55, "top": 0.0, "right": 1.0, "bottom": 0.5, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.55, "top": 0.5, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "classic_3_cols",
+      "name": "3 Columnas",
+      "category": "CLASSIC",
+      "minPhotos": 3,
+      "maxPhotos": 3,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 0.3333, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.3333, "top": 0.0, "right": 0.6667, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.6667, "top": 0.0, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "classic_4_grid",
+      "name": "4 Cuadrícula",
+      "category": "CLASSIC",
+      "minPhotos": 4,
+      "maxPhotos": 4,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 0.5, "bottom": 0.5, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.0, "right": 1.0, "bottom": 0.5, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.0, "top": 0.5, "right": 0.5, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.5, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "classic_5_mosaic",
+      "name": "5 Mosaico",
+      "category": "CLASSIC",
+      "minPhotos": 5,
+      "maxPhotos": 5,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 0.5, "bottom": 0.52, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.0, "right": 1.0, "bottom": 0.52, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.0, "top": 0.52, "right": 0.3333, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.3333, "top": 0.52, "right": 0.6667, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.6667, "top": 0.52, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "classic_6_grid",
+      "name": "6 Fotos",
+      "category": "CLASSIC",
+      "minPhotos": 6,
+      "maxPhotos": 6,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 0.5, "bottom": 0.3333, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.0, "right": 1.0, "bottom": 0.3333, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.0, "top": 0.3333, "right": 0.5, "bottom": 0.6667, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.3333, "right": 1.0, "bottom": 0.6667, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.0, "top": 0.6667, "right": 0.5, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.6667, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "classic_9_grid",
+      "name": "9 Mosaico",
+      "category": "CLASSIC",
+      "minPhotos": 7,
+      "maxPhotos": 9,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 0.3333, "bottom": 0.3333, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.3333, "top": 0.0, "right": 0.6667, "bottom": 0.3333, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.6667, "top": 0.0, "right": 1.0, "bottom": 0.3333, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.0, "top": 0.3333, "right": 0.3333, "bottom": 0.6667, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.3333, "top": 0.3333, "right": 0.6667, "bottom": 0.6667, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.6667, "top": 0.3333, "right": 1.0, "bottom": 0.6667, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.0, "top": 0.6667, "right": 0.3333, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.3333, "top": 0.6667, "right": 0.6667, "bottom": 1.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.6667, "top": 0.6667, "right": 1.0, "bottom": 1.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "flower_5_petals",
+      "name": "Flor 5 Pétalos",
+      "category": "SHAPES",
+      "minPhotos": 1,
+      "maxPhotos": 6,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.31, "top": 0.02, "right": 0.69, "bottom": 0.45, "rotationDeg": 0.0, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "PETAL" } },
+        { "left": 0.56, "top": 0.19, "right": 0.94, "bottom": 0.62, "rotationDeg": 72.0, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "PETAL" } },
+        { "left": 0.46, "top": 0.50, "right": 0.84, "bottom": 0.93, "rotationDeg": 144.0, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "PETAL" } },
+        { "left": 0.16, "top": 0.50, "right": 0.54, "bottom": 0.93, "rotationDeg": 216.0, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "PETAL" } },
+        { "left": 0.06, "top": 0.19, "right": 0.44, "bottom": 0.62, "rotationDeg": 288.0, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "PETAL" } },
+        { "left": 0.32, "top": 0.32, "right": 0.68, "bottom": 0.68, "rotationDeg": 0.0, "zIndex": 3, "shadowDp": 8.0, "shape": { "type": "CIRCLE" } }
+      ],
+      "decorations": [
+        { "type": "RING", "x": 0.5, "y": 0.5, "size": 0.39, "colorHex": "#E09F3E", "alpha": 0.75 },
+        { "type": "SPARKLE", "x": 0.14, "y": 0.14, "size": 0.055, "colorHex": "#E09F3E", "alpha": 0.85 },
+        { "type": "SPARKLE", "x": 0.86, "y": 0.14, "size": 0.05, "colorHex": "#D95D39", "alpha": 0.85 }
+      ]
+    },
+    {
+      "id": "flower_6_daisy",
+      "name": "Margarita",
+      "category": "SHAPES",
+      "minPhotos": 1,
+      "maxPhotos": 7,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.33, "top": 0.02, "right": 0.67, "bottom": 0.43, "rotationDeg": 0.0, "zIndex": 1, "shadowDp": 3.0, "shape": { "type": "PETAL" } },
+        { "left": 0.56, "top": 0.15, "right": 0.90, "bottom": 0.56, "rotationDeg": 60.0, "zIndex": 1, "shadowDp": 3.0, "shape": { "type": "PETAL" } },
+        { "left": 0.56, "top": 0.44, "right": 0.90, "bottom": 0.85, "rotationDeg": 120.0, "zIndex": 1, "shadowDp": 3.0, "shape": { "type": "PETAL" } },
+        { "left": 0.33, "top": 0.57, "right": 0.67, "bottom": 0.98, "rotationDeg": 180.0, "zIndex": 1, "shadowDp": 3.0, "shape": { "type": "PETAL" } },
+        { "left": 0.10, "top": 0.44, "right": 0.44, "bottom": 0.85, "rotationDeg": 240.0, "zIndex": 1, "shadowDp": 3.0, "shape": { "type": "PETAL" } },
+        { "left": 0.10, "top": 0.15, "right": 0.44, "bottom": 0.56, "rotationDeg": 300.0, "zIndex": 1, "shadowDp": 3.0, "shape": { "type": "PETAL" } },
+        { "left": 0.34, "top": 0.34, "right": 0.66, "bottom": 0.66, "rotationDeg": 0.0, "zIndex": 3, "shadowDp": 8.0, "shape": { "type": "CIRCLE" } }
+      ],
+      "decorations": [
+        { "type": "RING", "x": 0.5, "y": 0.5, "size": 0.35, "colorHex": "#E09F3E", "alpha": 0.85 }
+      ]
+    },
+    {
+      "id": "flower_lotus",
+      "name": "Flor de Loto",
+      "category": "SHAPES",
+      "minPhotos": 3,
+      "maxPhotos": 5,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.04, "top": 0.34, "right": 0.44, "bottom": 0.88, "rotationDeg": -42.0, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "PETAL" } },
+        { "left": 0.56, "top": 0.34, "right": 0.96, "bottom": 0.88, "rotationDeg": 42.0, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "PETAL" } },
+        { "left": 0.16, "top": 0.22, "right": 0.56, "bottom": 0.86, "rotationDeg": -20.0, "zIndex": 2, "shadowDp": 5.0, "shape": { "type": "PETAL" } },
+        { "left": 0.44, "top": 0.22, "right": 0.84, "bottom": 0.86, "rotationDeg": 20.0, "zIndex": 2, "shadowDp": 5.0, "shape": { "type": "PETAL" } },
+        { "left": 0.28, "top": 0.08, "right": 0.72, "bottom": 0.86, "rotationDeg": 0.0, "zIndex": 3, "shadowDp": 8.0, "shape": { "type": "PETAL" } }
+      ],
+      "decorations": [
+        { "type": "LEAF", "x": 0.18, "y": 0.88, "size": 0.12, "rotationDeg": -48.0, "colorHex": "#1B7A43", "alpha": 0.65 },
+        { "type": "LEAF", "x": 0.82, "y": 0.88, "size": 0.12, "rotationDeg": 48.0, "colorHex": "#1B7A43", "alpha": 0.65 }
+      ]
+    },
+    {
+      "id": "shape_heart_hero",
+      "name": "Corazón",
+      "category": "SHAPES",
+      "minPhotos": 1,
+      "maxPhotos": 1,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.06, "top": 0.08, "right": 0.94, "bottom": 0.94, "zIndex": 1, "shadowDp": 6.0, "shape": { "type": "HEART" } }
+      ],
+      "decorations": [
+        { "type": "SPARKLE", "x": 0.15, "y": 0.15, "size": 0.06, "colorHex": "#D95D39", "alpha": 0.8 },
+        { "type": "SPARKLE", "x": 0.86, "y": 0.82, "size": 0.055, "colorHex": "#E09F3E", "alpha": 0.8 }
+      ]
+    },
+    {
+      "id": "shape_twin_hearts",
+      "name": "Doble Corazón",
+      "category": "SHAPES",
+      "minPhotos": 2,
+      "maxPhotos": 2,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.04, "top": 0.08, "right": 0.64, "bottom": 0.68, "rotationDeg": -9.0, "zIndex": 1, "shadowDp": 6.0, "shape": { "type": "HEART" } },
+        { "left": 0.36, "top": 0.30, "right": 0.96, "bottom": 0.90, "rotationDeg": 8.0, "zIndex": 2, "shadowDp": 8.0, "shape": { "type": "HEART" } }
+      ]
+    },
+    {
+      "id": "shape_star_orbit",
+      "name": "Estrella",
+      "category": "SHAPES",
+      "minPhotos": 1,
+      "maxPhotos": 5,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.04, "top": 0.04, "right": 0.36, "bottom": 0.36, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "CIRCLE" } },
+        { "left": 0.64, "top": 0.04, "right": 0.96, "bottom": 0.36, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "CIRCLE" } },
+        { "left": 0.04, "top": 0.64, "right": 0.36, "bottom": 0.96, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "CIRCLE" } },
+        { "left": 0.64, "top": 0.64, "right": 0.96, "bottom": 0.96, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "CIRCLE" } },
+        { "left": 0.18, "top": 0.18, "right": 0.82, "bottom": 0.82, "zIndex": 3, "shadowDp": 9.0, "shape": { "type": "STAR", "points": 5, "innerRadiusRatio": 0.48 } }
+      ]
+    },
+    {
+      "id": "shape_honeycomb_6",
+      "name": "Panal Hexagonal",
+      "category": "SHAPES",
+      "minPhotos": 4,
+      "maxPhotos": 6,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.15, "top": 0.04, "right": 0.50, "bottom": 0.39, "zIndex": 1, "shape": { "type": "HEXAGON" } },
+        { "left": 0.50, "top": 0.04, "right": 0.85, "bottom": 0.39, "zIndex": 1, "shape": { "type": "HEXAGON" } },
+        { "left": 0.01, "top": 0.33, "right": 0.36, "bottom": 0.68, "zIndex": 1, "shape": { "type": "HEXAGON" } },
+        { "left": 0.33, "top": 0.33, "right": 0.68, "bottom": 0.68, "zIndex": 2, "shape": { "type": "HEXAGON" } },
+        { "left": 0.64, "top": 0.33, "right": 0.99, "bottom": 0.68, "zIndex": 1, "shape": { "type": "HEXAGON" } },
+        { "left": 0.33, "top": 0.62, "right": 0.68, "bottom": 0.97, "zIndex": 1, "shape": { "type": "HEXAGON" } }
+      ]
+    },
+    {
+      "id": "editorial_arch_solo",
+      "name": "Arco Editorial",
+      "category": "EDITORIAL",
+      "minPhotos": 1,
+      "maxPhotos": 1,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.08, "top": 0.04, "right": 0.92, "bottom": 0.96, "zIndex": 1, "shadowDp": 5.0, "shape": { "type": "ARCH" } }
+      ]
+    },
+    {
+      "id": "editorial_arch_trio",
+      "name": "Trío de Arcos",
+      "category": "EDITORIAL",
+      "minPhotos": 3,
+      "maxPhotos": 3,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.02, "top": 0.04, "right": 0.56, "bottom": 0.96, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "ARCH" } },
+        { "left": 0.59, "top": 0.04, "right": 0.98, "bottom": 0.49, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "ARCH" } },
+        { "left": 0.59, "top": 0.52, "right": 0.98, "bottom": 0.96, "zIndex": 1, "shadowDp": 4.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "editorial_polaroid_duo",
+      "name": "Polaroid Dúo",
+      "category": "EDITORIAL",
+      "minPhotos": 2,
+      "maxPhotos": 2,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.06, "top": 0.10, "right": 0.62, "bottom": 0.78, "rotationDeg": -7.0, "zIndex": 1, "polaroidStyle": true, "shadowDp": 10.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.38, "top": 0.20, "right": 0.94, "bottom": 0.88, "rotationDeg": 6.5, "zIndex": 2, "polaroidStyle": true, "shadowDp": 12.0, "shape": { "type": "RECTANGLE" } }
+      ],
+      "decorations": [
+        { "type": "TAPE", "x": 0.31, "y": 0.11, "size": 0.18, "rotationDeg": -12.0, "colorHex": "#E09F3E", "alpha": 0.55 },
+        { "type": "TAPE", "x": 0.68, "y": 0.21, "size": 0.18, "rotationDeg": 14.0, "colorHex": "#D95D39", "alpha": 0.5 }
+      ]
+    },
+    {
+      "id": "editorial_polaroid_4",
+      "name": "Mesa Polaroid",
+      "category": "EDITORIAL",
+      "minPhotos": 3,
+      "maxPhotos": 4,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.05, "top": 0.05, "right": 0.52, "bottom": 0.54, "rotationDeg": -5.5, "zIndex": 1, "polaroidStyle": true, "shadowDp": 9.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.48, "top": 0.07, "right": 0.95, "bottom": 0.56, "rotationDeg": 4.5, "zIndex": 2, "polaroidStyle": true, "shadowDp": 9.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.07, "top": 0.45, "right": 0.54, "bottom": 0.94, "rotationDeg": 3.5, "zIndex": 3, "polaroidStyle": true, "shadowDp": 10.0, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.46, "top": 0.44, "right": 0.93, "bottom": 0.93, "rotationDeg": -4.0, "zIndex": 4, "polaroidStyle": true, "shadowDp": 11.0, "shape": { "type": "RECTANGLE" } }
+      ]
+    },
+    {
+      "id": "editorial_filmstrip",
+      "name": "Tira de Cine",
+      "category": "EDITORIAL",
+      "minPhotos": 3,
+      "maxPhotos": 4,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.13, "top": 0.04, "right": 0.87, "bottom": 0.27, "zIndex": 1, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.13, "top": 0.28, "right": 0.87, "bottom": 0.51, "zIndex": 1, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.13, "top": 0.52, "right": 0.87, "bottom": 0.75, "zIndex": 1, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.13, "top": 0.76, "right": 0.87, "bottom": 0.96, "zIndex": 1, "shape": { "type": "RECTANGLE" } }
+      ],
+      "decorations": [
+        { "type": "FILM_HOLES", "x": 0.055, "y": 0.5, "size": 0.045, "colorHex": "#8B716A", "alpha": 0.55 },
+        { "type": "FILM_HOLES", "x": 0.945, "y": 0.5, "size": 0.045, "colorHex": "#8B716A", "alpha": 0.55 }
+      ]
+    },
+    {
+      "id": "creative_diagonal_2",
+      "name": "Corte Diagonal",
+      "category": "CREATIVE",
+      "minPhotos": 2,
+      "maxPhotos": 2,
+      "stitchDirection": "NONE",
+      "slots": [
+        {
+          "left": 0.0, "top": 0.0, "right": 1.0, "bottom": 1.0, "zIndex": 1,
+          "shape": {
+            "type": "POLYGON",
+            "vertices": [
+              { "x": 0.0, "y": 0.0 },
+              { "x": 0.97, "y": 0.0 },
+              { "x": 0.0, "y": 0.97 }
+            ]
+          }
+        },
+        {
+          "left": 0.0, "top": 0.0, "right": 1.0, "bottom": 1.0, "zIndex": 1,
+          "shape": {
+            "type": "POLYGON",
+            "vertices": [
+              { "x": 1.0, "y": 0.03 },
+              { "x": 1.0, "y": 1.0 },
+              { "x": 0.03, "y": 1.0 }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "creative_diagonal_3",
+      "name": "Dinámico 3",
+      "category": "CREATIVE",
+      "minPhotos": 3,
+      "maxPhotos": 3,
+      "stitchDirection": "NONE",
+      "slots": [
+        {
+          "left": 0.0, "top": 0.0, "right": 1.0, "bottom": 1.0, "zIndex": 1,
+          "shape": {
+            "type": "POLYGON",
+            "vertices": [
+              { "x": 0.0, "y": 0.0 },
+              { "x": 1.0, "y": 0.0 },
+              { "x": 1.0, "y": 0.34 },
+              { "x": 0.0, "y": 0.48 }
+            ]
+          }
+        },
+        {
+          "left": 0.0, "top": 0.0, "right": 1.0, "bottom": 1.0, "zIndex": 1,
+          "shape": {
+            "type": "POLYGON",
+            "vertices": [
+              { "x": 0.0, "y": 0.51 },
+              { "x": 0.49, "y": 0.44 },
+              { "x": 0.49, "y": 1.0 },
+              { "x": 0.0, "y": 1.0 }
+            ]
+          }
+        },
+        {
+          "left": 0.0, "top": 0.0, "right": 1.0, "bottom": 1.0, "zIndex": 1,
+          "shape": {
+            "type": "POLYGON",
+            "vertices": [
+              { "x": 0.51, "y": 0.44 },
+              { "x": 1.0, "y": 0.37 },
+              { "x": 1.0, "y": 1.0 },
+              { "x": 0.51, "y": 1.0 }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "creative_diamond_center",
+      "name": "Diamante Central",
+      "category": "CREATIVE",
+      "minPhotos": 5,
+      "maxPhotos": 5,
+      "stitchDirection": "NONE",
+      "slots": [
+        { "left": 0.0, "top": 0.0, "right": 0.5, "bottom": 0.5, "zIndex": 1, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.0, "right": 1.0, "bottom": 0.5, "zIndex": 1, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.0, "top": 0.5, "right": 0.5, "bottom": 1.0, "zIndex": 1, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.5, "top": 0.5, "right": 1.0, "bottom": 1.0, "zIndex": 1, "shape": { "type": "RECTANGLE" } },
+        { "left": 0.24, "top": 0.24, "right": 0.76, "bottom": 0.76, "zIndex": 3, "shadowDp": 10.0, "shape": { "type": "DIAMOND" } }
+      ]
+    },
+    {
+      "id": "stitch_vertical",
+      "name": "Coser Vertical",
+      "category": "STITCH",
+      "minPhotos": 2,
+      "maxPhotos": 9,
+      "stitchDirection": "VERTICAL",
+      "slots": []
+    },
+    {
+      "id": "stitch_horizontal",
+      "name": "Coser Horizontal",
+      "category": "STITCH",
+      "minPhotos": 2,
+      "maxPhotos": 9,
+      "stitchDirection": "HORIZONTAL",
+      "slots": []
+    }
+  ]
+}

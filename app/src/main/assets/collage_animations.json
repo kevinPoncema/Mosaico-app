@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "animations": [
+    {
+      "id": "anim_flower_bloom",
+      "name": "Floración",
+      "description": "Los pétalos y fotos se abren desde el centro",
+      "defaultDurationMs": 6000,
+      "slotMotion": {
+        "staggerDelayMs": 140,
+        "centerFirst": true,
+        "radialExpandAmount": 0.30,
+        "keyframes": [
+          { "timeFraction": 0.0, "scale": 0.15, "alpha": 0.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": -22.0, "easing": "OVERSHOOT" },
+          { "timeFraction": 0.34, "scale": 1.04, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 2.0, "easing": "EASE_OUT_CUBIC" },
+          { "timeFraction": 0.48, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_IN_OUT" },
+          { "timeFraction": 1.0, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "LINEAR" }
+        ],
+        "wave": {
+          "ampX": 0.0,
+          "ampY": 0.008,
+          "ampScale": 0.025,
+          "ampRotationDeg": 2.2,
+          "cyclesPerLoop": 2.0,
+          "phaseStepRad": 0.9
+        }
+      },
+      "particles": {
+        "type": "PETAL",
+        "count": 14,
+        "colorsHex": ["#E09F3E", "#D95D39", "#FFB5A0", "#FFFFFF"],
+        "minSize": 0.018,
+        "maxSize": 0.036,
+        "driftY": 0.55,
+        "swayX": 0.06,
+        "spinDegPerLoop": 240.0,
+        "alpha": 0.72
+      },
+      "textMotion": { "type": "FADE_UP", "delayFraction": 0.25, "durationFraction": 0.25 }
+    },
+    {
+      "id": "anim_polaroid_drop",
+      "name": "Caída Polaroid",
+      "description": "Cada foto cae suavemente sobre el lienzo",
+      "defaultDurationMs": 6000,
+      "slotMotion": {
+        "staggerDelayMs": 220,
+        "centerFirst": false,
+        "radialExpandAmount": 0.0,
+        "keyframes": [
+          { "timeFraction": 0.0, "scale": 1.25, "alpha": 0.0, "offsetX": 0.0, "offsetY": -0.28, "rotationDeg": -14.0, "easing": "EASE_OUT_CUBIC" },
+          { "timeFraction": 0.30, "scale": 0.98, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.01, "rotationDeg": 2.0, "easing": "EASE_IN_OUT" },
+          { "timeFraction": 0.42, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_IN_OUT" },
+          { "timeFraction": 1.0, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "LINEAR" }
+        ],
+        "wave": {
+          "ampX": 0.004,
+          "ampY": 0.006,
+          "ampScale": 0.01,
+          "ampRotationDeg": 1.2,
+          "cyclesPerLoop": 1.0,
+          "phaseStepRad": 1.1
+        }
+      },
+      "particles": {
+        "type": "SPARKLE",
+        "count": 12,
+        "colorsHex": ["#E09F3E", "#FFFFFF", "#FFEDE8"],
+        "minSize": 0.014,
+        "maxSize": 0.030,
+        "driftY": -0.25,
+        "swayX": 0.03,
+        "spinDegPerLoop": 180.0,
+        "alpha": 0.78
+      },
+      "textMotion": { "type": "SCALE_POP", "delayFraction": 0.30, "durationFraction": 0.22 }
+    },
+    {
+      "id": "anim_stagger_cascade",
+      "name": "Cascada Dinámica",
+      "description": "Aparición escalonada con rebote limpio",
+      "defaultDurationMs": 5500,
+      "slotMotion": {
+        "staggerDelayMs": 160,
+        "centerFirst": false,
+        "radialExpandAmount": 0.0,
+        "keyframes": [
+          { "timeFraction": 0.0, "scale": 0.45, "alpha": 0.0, "offsetX": 0.0, "offsetY": 0.14, "rotationDeg": 0.0, "easing": "OVERSHOOT" },
+          { "timeFraction": 0.32, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_OUT_CUBIC" },
+          { "timeFraction": 1.0, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "LINEAR" }
+        ],
+        "wave": {
+          "ampX": 0.0,
+          "ampY": 0.007,
+          "ampScale": 0.015,
+          "ampRotationDeg": 0.0,
+          "cyclesPerLoop": 2.0,
+          "phaseStepRad": 0.75
+        }
+      },
+      "particles": {
+        "type": "SPARKLE",
+        "count": 10,
+        "colorsHex": ["#E09F3E", "#D95D39", "#FFFFFF"],
+        "minSize": 0.014,
+        "maxSize": 0.026,
+        "driftY": -0.30,
+        "swayX": 0.025,
+        "spinDegPerLoop": 140.0,
+        "alpha": 0.7
+      },
+      "textMotion": { "type": "FADE_UP", "delayFraction": 0.20, "durationFraction": 0.25 }
+    },
+    {
+      "id": "anim_floating_dream",
+      "name": "Flotación Suave",
+      "description": "Movimiento ligero con luces bokeh cálidas",
+      "defaultDurationMs": 6500,
+      "slotMotion": {
+        "staggerDelayMs": 120,
+        "centerFirst": false,
+        "radialExpandAmount": 0.0,
+        "keyframes": [
+          { "timeFraction": 0.0, "scale": 0.90, "alpha": 0.0, "offsetX": 0.0, "offsetY": 0.06, "rotationDeg": 0.0, "easing": "EASE_OUT_CUBIC" },
+          { "timeFraction": 0.25, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_IN_OUT" },
+          { "timeFraction": 1.0, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "LINEAR" }
+        ],
+        "wave": {
+          "ampX": 0.012,
+          "ampY": 0.016,
+          "ampScale": 0.022,
+          "ampRotationDeg": 1.8,
+          "cyclesPerLoop": 2.0,
+          "phaseStepRad": 1.3
+        }
+      },
+      "particles": {
+        "type": "BOKEH",
+        "count": 16,
+        "colorsHex": ["#FFEEDD", "#E09F3E", "#FFEDE8", "#FFFFFF"],
+        "minSize": 0.025,
+        "maxSize": 0.068,
+        "driftY": -0.35,
+        "swayX": 0.045,
+        "spinDegPerLoop": 0.0,
+        "alpha": 0.34
+      },
+      "textMotion": { "type": "GENTLE_BREATHE", "delayFraction": 0.10, "durationFraction": 0.25 }
+    },
+    {
+      "id": "anim_heartbeat_love",
+      "name": "Latido y Corazones",
+      "description": "Pulso rítmico suave con corazones flotantes",
+      "defaultDurationMs": 6000,
+      "slotMotion": {
+        "staggerDelayMs": 110,
+        "centerFirst": true,
+        "radialExpandAmount": 0.08,
+        "keyframes": [
+          { "timeFraction": 0.0, "scale": 0.72, "alpha": 0.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "OVERSHOOT" },
+          { "timeFraction": 0.24, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_OUT_CUBIC" },
+          { "timeFraction": 1.0, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "LINEAR" }
+        ],
+        "wave": {
+          "ampX": 0.0,
+          "ampY": 0.005,
+          "ampScale": 0.042,
+          "ampRotationDeg": 1.0,
+          "cyclesPerLoop": 3.0,
+          "phaseStepRad": 0.55
+        }
+      },
+      "particles": {
+        "type": "HEART",
+        "count": 14,
+        "colorsHex": ["#D95D39", "#A43716", "#FFB5A0", "#E09F3E"],
+        "minSize": 0.018,
+        "maxSize": 0.036,
+        "driftY": -0.58,
+        "swayX": 0.045,
+        "spinDegPerLoop": 45.0,
+        "alpha": 0.76
+      },
+      "textMotion": { "type": "SCALE_POP", "delayFraction": 0.20, "durationFraction": 0.20 }
+    },
+    {
+      "id": "anim_editorial_reveal",
+      "name": "Revelación Editorial",
+      "description": "Deslizamiento lateral elegante tipo revista",
+      "defaultDurationMs": 6000,
+      "slotMotion": {
+        "staggerDelayMs": 170,
+        "centerFirst": false,
+        "radialExpandAmount": 0.0,
+        "keyframes": [
+          { "timeFraction": 0.0, "scale": 0.96, "alpha": 0.0, "offsetX": -0.24, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_OUT_CUBIC" },
+          { "timeFraction": 0.30, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_IN_OUT" },
+          { "timeFraction": 1.0, "scale": 1.02, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "LINEAR" }
+        ],
+        "wave": {
+          "ampX": 0.004,
+          "ampY": 0.0,
+          "ampScale": 0.01,
+          "ampRotationDeg": 0.0,
+          "cyclesPerLoop": 1.0,
+          "phaseStepRad": 0.8
+        }
+      },
+      "particles": {
+        "type": "SPARKLE",
+        "count": 8,
+        "colorsHex": ["#E09F3E", "#FFFFFF"],
+        "minSize": 0.012,
+        "maxSize": 0.024,
+        "driftY": -0.18,
+        "swayX": 0.02,
+        "spinDegPerLoop": 120.0,
+        "alpha": 0.65
+      },
+      "textMotion": { "type": "FADE_UP", "delayFraction": 0.26, "durationFraction": 0.24 }
+    },
+    {
+      "id": "anim_festive_confetti",
+      "name": "Vaivén Festivo",
+      "description": "Balanceo alegre con confeti de colores",
+      "defaultDurationMs": 6000,
+      "slotMotion": {
+        "staggerDelayMs": 130,
+        "centerFirst": false,
+        "radialExpandAmount": 0.0,
+        "keyframes": [
+          { "timeFraction": 0.0, "scale": 0.55, "alpha": 0.0, "offsetX": 0.0, "offsetY": 0.10, "rotationDeg": -10.0, "easing": "OVERSHOOT" },
+          { "timeFraction": 0.30, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_OUT_CUBIC" },
+          { "timeFraction": 1.0, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "LINEAR" }
+        ],
+        "wave": {
+          "ampX": 0.006,
+          "ampY": 0.008,
+          "ampScale": 0.02,
+          "ampRotationDeg": 3.4,
+          "cyclesPerLoop": 2.0,
+          "phaseStepRad": 1.4
+        }
+      },
+      "particles": {
+        "type": "CONFETTI",
+        "count": 22,
+        "colorsHex": ["#D95D39", "#E09F3E", "#006575", "#1B7A43", "#FFB5A0"],
+        "minSize": 0.014,
+        "maxSize": 0.028,
+        "driftY": 0.72,
+        "swayX": 0.06,
+        "spinDegPerLoop": 360.0,
+        "alpha": 0.85
+      },
+      "textMotion": { "type": "SCALE_POP", "delayFraction": 0.18, "durationFraction": 0.22 }
+    },
+    {
+      "id": "anim_spiral_unfold",
+      "name": "Despliegue Espiral",
+      "description": "Giro radial que se acomoda en armonía",
+      "defaultDurationMs": 6000,
+      "slotMotion": {
+        "staggerDelayMs": 150,
+        "centerFirst": true,
+        "radialExpandAmount": 0.26,
+        "keyframes": [
+          { "timeFraction": 0.0, "scale": 0.25, "alpha": 0.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 45.0, "easing": "EASE_OUT_CUBIC" },
+          { "timeFraction": 0.38, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_IN_OUT" },
+          { "timeFraction": 1.0, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "LINEAR" }
+        ],
+        "wave": {
+          "ampX": 0.0,
+          "ampY": 0.0,
+          "ampScale": 0.028,
+          "ampRotationDeg": 2.6,
+          "cyclesPerLoop": 2.0,
+          "phaseStepRad": 1.0
+        }
+      },
+      "particles": {
+        "type": "SPARKLE",
+        "count": 14,
+        "colorsHex": ["#E09F3E", "#FFB5A0", "#FFFFFF"],
+        "minSize": 0.014,
+        "maxSize": 0.028,
+        "driftY": -0.22,
+        "swayX": 0.05,
+        "spinDegPerLoop": 270.0,
+        "alpha": 0.78
+      },
+      "textMotion": { "type": "FADE_UP", "delayFraction": 0.28, "durationFraction": 0.22 }
+    },
+    {
+      "id": "anim_zen_breathe",
+      "name": "Respiración Minimal",
+      "description": "Acercamiento calmo sin partículas",
+      "defaultDurationMs": 6000,
+      "slotMotion": {
+        "staggerDelayMs": 90,
+        "centerFirst": false,
+        "radialExpandAmount": 0.0,
+        "keyframes": [
+          { "timeFraction": 0.0, "scale": 0.94, "alpha": 0.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_OUT_CUBIC" },
+          { "timeFraction": 0.22, "scale": 1.0, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_IN_OUT" },
+          { "timeFraction": 1.0, "scale": 1.03, "alpha": 1.0, "offsetX": 0.0, "offsetY": 0.0, "rotationDeg": 0.0, "easing": "EASE_IN_OUT" }
+        ],
+        "wave": {
+          "ampX": 0.0,
+          "ampY": 0.0,
+          "ampScale": 0.022,
+          "ampRotationDeg": 0.0,
+          "cyclesPerLoop": 1.0,
+          "phaseStepRad": 0.5
+        }
+      },
+      "particles": null,
+      "textMotion": { "type": "GENTLE_BREATHE", "delayFraction": 0.12, "durationFraction": 0.20 }
+    }
+  ]
+}
