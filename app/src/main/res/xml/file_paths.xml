@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="mosaico_cache"
+        path="." />
+    <files-path
+        name="mosaico_files"
+        path="." />
+    <external-path
+        name="mosaico_external"
+        path="." />
+</paths>
